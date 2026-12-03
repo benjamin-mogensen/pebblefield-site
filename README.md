@@ -1,14 +1,14 @@
-# Minefield – No Ads! — support & privacy
+# Pebblefield – No Ads! — support & privacy
 
 Public host for the two pages App Store Connect requires:
 
-- <https://benjamin-mogensen.github.io/minefield-site/support.html>
-- <https://benjamin-mogensen.github.io/minefield-site/privacy.html>
+- <https://benjamin-mogensen.github.io/pebblefield-site/support.html>
+- <https://benjamin-mogensen.github.io/pebblefield-site/privacy.html>
 
 Static site (no build step), served by GitHub Pages from `main` at `/`
-(repo `benjamin-mogensen/minefield-site`, formerly `minefield-no-ads-site`).
+(repo `benjamin-mogensen/pebblefield-site`, formerly `pebblefield-site`).
 
-Source of truth for the wording lives in the private `MinefieldNoAds` repo:
+Source of truth for the wording lives in the private `PebblefieldNoAds` repo:
 `Documentation/PRIVACY_POLICY.md`, `Documentation/APP_STORE.md` and the Credits screen.
 Update both when the app's behaviour changes.
 
