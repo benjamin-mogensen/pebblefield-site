@@ -2,10 +2,11 @@
 
 Public host for the two pages App Store Connect requires:
 
-- <https://benjamin-mogensen.github.io/minefield-no-ads-site/support.html>
-- <https://benjamin-mogensen.github.io/minefield-no-ads-site/privacy.html>
+- <https://benjamin-mogensen.github.io/minefield-site/support.html>
+- <https://benjamin-mogensen.github.io/minefield-site/privacy.html>
 
-Static site (no build step), served by GitHub Pages from `main` at `/`.
+Static site (no build step), served by GitHub Pages from `main` at `/`
+(repo `benjamin-mogensen/minefield-site`, formerly `minefield-no-ads-site`).
 
 Source of truth for the wording lives in the private `MinefieldNoAds` repo:
 `Documentation/PRIVACY_POLICY.md`, `Documentation/APP_STORE.md` and the Credits screen.
